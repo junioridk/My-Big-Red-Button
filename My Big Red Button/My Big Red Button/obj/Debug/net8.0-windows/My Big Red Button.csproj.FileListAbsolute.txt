@@ -1,0 +1,17 @@
+C:\Users\Shehzad\Downloads\aayans random stuff\My Big Red Button\My Big Red Button\bin\Debug\net8.0-windows\My Big Red Button.exe
+C:\Users\Shehzad\Downloads\aayans random stuff\My Big Red Button\My Big Red Button\bin\Debug\net8.0-windows\My Big Red Button.deps.json
+C:\Users\Shehzad\Downloads\aayans random stuff\My Big Red Button\My Big Red Button\bin\Debug\net8.0-windows\My Big Red Button.runtimeconfig.json
+C:\Users\Shehzad\Downloads\aayans random stuff\My Big Red Button\My Big Red Button\bin\Debug\net8.0-windows\My Big Red Button.dll
+C:\Users\Shehzad\Downloads\aayans random stuff\My Big Red Button\My Big Red Button\bin\Debug\net8.0-windows\My Big Red Button.pdb
+C:\Users\Shehzad\Downloads\aayans random stuff\My Big Red Button\My Big Red Button\obj\Debug\net8.0-windows\My_Big_Red_Button.Circular_Button.resources
+C:\Users\Shehzad\Downloads\aayans random stuff\My Big Red Button\My Big Red Button\obj\Debug\net8.0-windows\My_Big_Red_Button.Form1.resources
+C:\Users\Shehzad\Downloads\aayans random stuff\My Big Red Button\My Big Red Button\obj\Debug\net8.0-windows\My Big Red Button.csproj.GenerateResource.cache
+C:\Users\Shehzad\Downloads\aayans random stuff\My Big Red Button\My Big Red Button\obj\Debug\net8.0-windows\My Big Red Button.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Shehzad\Downloads\aayans random stuff\My Big Red Button\My Big Red Button\obj\Debug\net8.0-windows\My Big Red Button.AssemblyInfoInputs.cache
+C:\Users\Shehzad\Downloads\aayans random stuff\My Big Red Button\My Big Red Button\obj\Debug\net8.0-windows\My Big Red Button.AssemblyInfo.cs
+C:\Users\Shehzad\Downloads\aayans random stuff\My Big Red Button\My Big Red Button\obj\Debug\net8.0-windows\My Big Red Button.csproj.CoreCompileInputs.cache
+C:\Users\Shehzad\Downloads\aayans random stuff\My Big Red Button\My Big Red Button\obj\Debug\net8.0-windows\My Big Red Button.dll
+C:\Users\Shehzad\Downloads\aayans random stuff\My Big Red Button\My Big Red Button\obj\Debug\net8.0-windows\refint\My Big Red Button.dll
+C:\Users\Shehzad\Downloads\aayans random stuff\My Big Red Button\My Big Red Button\obj\Debug\net8.0-windows\My Big Red Button.pdb
+C:\Users\Shehzad\Downloads\aayans random stuff\My Big Red Button\My Big Red Button\obj\Debug\net8.0-windows\My Big Red Button.genruntimeconfig.cache
+C:\Users\Shehzad\Downloads\aayans random stuff\My Big Red Button\My Big Red Button\obj\Debug\net8.0-windows\ref\My Big Red Button.dll
